@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    background-image: url(Images/background.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    width: 90%;
+    color: white;
+    font-size: 25px;
+    background-color: transparent;
+    border: 8px solid rgb(117, 178, 25);
+    padding: 30px;
+}
